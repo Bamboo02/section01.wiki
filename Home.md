@@ -1,1 +1,1 @@
-Welcome to the section01 wiki!
+## 반갑습니다. 프로그램을 다루는 것이 몹시 기대가 됩니다. 
