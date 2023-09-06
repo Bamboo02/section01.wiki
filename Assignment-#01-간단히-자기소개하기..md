@@ -4,3 +4,6 @@
 
 
 * 첫번째 과제: 자기소개하기
+![bamboo-1283976_1280](https://github.com/Bamboo02/section01/assets/144216203/0977a3c9-5fdd-4970-acb4-cd1bc36bb52f)
+
+
