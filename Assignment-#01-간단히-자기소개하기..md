@@ -5,4 +5,4 @@
 
 * 첫번째 과제: 자기소개하기
 
-![](https://pixabay.com/ko/photos/%EB%8C%80%EB%82%98%EB%AC%B4-%EB%85%B9%EC%83%89-%EB%8C%80%EB%82%98%EB%AC%B4-%EC%88%B2-%EB%82%98%EB%AC%B4-3028709/)
+![대나무.](https://pixabay.com/ko/photos/%EB%8C%80%EB%82%98%EB%AC%B4-%EB%85%B9%EC%83%89-%EB%8C%80%EB%82%98%EB%AC%B4-%EC%88%B2-%EB%82%98%EB%AC%B4-3028709/)
