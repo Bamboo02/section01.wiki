@@ -12,4 +12,16 @@
 
 
 2. spread sheet파일 가져오기
+
+나는 이러한 개발제한 구역과의 인접성이 공동주택의 미분양과의 상관성이 있는지에 대한 궁금증이 생겼다. 
+그래서 부산공공데이터포털 > 데이터셋 > 부산광역시_공동주택 미분양 현황 에서 xls파일을 다운로드 하였다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/3f1e32e8-fbd4-4524-b95c-e1666fbb5288)
+
+이후
+QGIS에 불러오기 하였다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/6f79d56f-c41f-4b29-b0e8-a1deaa25ec4e)
+
+
+
+
 3. 지오레퍼런스 해보기.
