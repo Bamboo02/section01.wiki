@@ -45,4 +45,27 @@ QGIS에 불러오기 하였다.
 
 3. 지오레퍼런스 해보기.
 
-~지도를 투영해보기.
+2022 부산광역시 관광정책에 대한 좋은 지도를 발견해서,
+이를 지오레퍼런싱 하기로 하였다.
+
+지오레퍼런스로 불러온 모습이다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/68348db0-e409-4dce-b3fb-e6b01789c2a4)
+
+그리고 지오레퍼런스를 수월하게 하기 위해 실습파일에서 
+시군구 행정구역관련 파일을 잠시 레이어 추가하였다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/ab503819-d21d-4c6e-b6a6-f071c28f09bb)
+
+gcp를 10개 직접 찍었다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/9836442d-ffc5-4747-9e91-67a18875d56e)
+
+
+이후 변환설정을 마친 후 지오레퍼런싱 한 모습이다.
+시군구 레이어는 꺼두면 지오레퍼런싱 한 모습을 잘 볼 수 있다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/965e0322-67a1-4bc5-a42e-db2bb96c0462)
+
+
+![image](https://github.com/Bamboo02/section01/assets/144216203/dbb77a9d-fa9d-4000-98ae-f2c0803c1db9)
+이런부분들을 볼 때 지오레퍼런싱이 정밀하게 되지는 않았다. 아무래도 gcp를 직접 지정하는 과정에서의 오차와 
+데이터 자체의 오차때문에 이런 일이 벌어진 것 같다.
+
+
