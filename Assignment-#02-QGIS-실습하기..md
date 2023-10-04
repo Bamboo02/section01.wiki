@@ -22,6 +22,10 @@ QGIS에 불러오기 하였다.
 ![image](https://github.com/Bamboo02/section01/assets/144216203/6f79d56f-c41f-4b29-b0e8-a1deaa25ec4e)
 
 
+결과는 다음과 같았다.
+![image](https://github.com/Bamboo02/section01/assets/144216203/88ea5e04-5d88-4104-bee8-740d9caf2298)
+
+개발제한개한구역과 가깝다고 하여서 
 
 
 3. 지오레퍼런스 해보기.
