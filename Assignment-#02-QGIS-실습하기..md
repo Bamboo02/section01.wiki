@@ -9,6 +9,7 @@
 
 ![image](https://github.com/Bamboo02/section01/assets/144216203/3f36e05e-5bb3-4e14-b662-78e69c824e0f)
 
+좌표계 맞춰주기.
 
 
 2. spread sheet파일 가져오기
@@ -26,6 +27,8 @@ QGIS에 불러오기 하였다.
 ![image](https://github.com/Bamboo02/section01/assets/144216203/88ea5e04-5d88-4104-bee8-740d9caf2298)
 
 개발제한개한구역과 가깝다고 하여서 
-
+~한 건 아닌 것 같다.
 
 3. 지오레퍼런스 해보기.
+
+~지도를 투영해보기.
